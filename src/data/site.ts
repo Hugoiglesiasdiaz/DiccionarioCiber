@@ -118,6 +118,32 @@ export const TEMAS: Partial<Record<AsignaturaId, Tema[]>> = {
       descripcion: 'Cómo se decide cuánta seguridad necesita una aplicación y las fuentes abiertas que lo apoyan: CWE, CVE, NIST, OWASP.',
     },
   ],
+  incidentes: [
+    {
+      id: 'introduccion',
+      nombre: 'Prevención y concienciación',
+      descripcion: 'Qué es un incidente, amenazas comunes (ransomware, phishing, DDoS), el factor humano y cómo se monta un plan de prevención y concienciación.',
+    },
+    {
+      id: 'taxonomia',
+      nombre: 'Taxonomía y detección de incidentes',
+      descripcion: 'Clasificar y priorizar incidentes (Guía Nacional, VERIS, ATT&CK) y detectarlos: equipos rojo, azul y purple, SOC, SIEM e IDS.',
+    },
+  ],
+  normativa: [
+    {
+      id: 'cumplimiento',
+      nombre: 'Puntos principales del cumplimiento normativo',
+      descripcion: 'Qué es el compliance, compromisos obligatorios y voluntarios, buen gobierno, ética y código ético, compliance officer y cumplimiento con terceros.',
+    },
+  ],
+  bastionado: [
+    {
+      id: 'control-acceso',
+      nombre: 'Control de acceso y autenticación',
+      descripcion: 'Qué es bastionar, autenticación y autorización, políticas de contraseñas en Linux y Windows, Active Directory, GPO y permisos.',
+    },
+  ],
   forense: [
     {
       id: 'introduccion',

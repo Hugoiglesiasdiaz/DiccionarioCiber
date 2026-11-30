@@ -15,6 +15,13 @@ cuyo nombre empieza por `test_`, y se comprueba con el `assert` normal de Python
 falla, pytest muestra los valores que se comparaban. También ejecuta los tests escritos
 con `unittest`. La teoría está en [Pruebas unitarias](../../conceptos/pruebas-unitarias/).
 
+## Para qué sirve
+
+- Automatizar las pruebas unitarias de funciones y clases Python.
+- Repetir todas las pruebas tras cada cambio (regresión), en local o en CI.
+- Reutilizar la preparación con *fixtures*, probar muchos valores con `parametrize` y
+  medir la cobertura con `pytest-cov`.
+
 ## Instalación
 
 ```bash
@@ -166,3 +173,11 @@ pytest                                # también los ejecuta
 
 La misma batería que en Java, en Python: [Pruebas unitarias de una
 calculadora](../../casos/pruebas-unitarias-calculadora/).
+
+## Advertencias
+
+- Que todos los tests pasen no significa que el código no tenga fallos: solo que no los
+  tiene en los casos probados. Incluye valores límite y entradas no válidas.
+- Python no comprueba tipos: si la función solo debe aceptar enteros, pruébalo con `4.0`
+  o `True`, que de otro modo pasan sin error.
+- Una cobertura del 100 % indica que se ejecutó cada línea, no que se comprobara bien.

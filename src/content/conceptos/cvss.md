@@ -2,7 +2,7 @@
 titulo: CVSS
 descripcion: "Cómo se puntúa la gravedad de una vulnerabilidad de 0 a 10 con CVSS: métricas base, vector, rangos de severidad y novedades de la versión 4.0."
 tipo: concepto
-asignaturas: [hacking, produccion]
+asignaturas: [hacking, produccion, incidentes]
 etiquetas: [CVSS, severidad, puntuación, vector, FIRST, NVD, crítica, vulnerabilidad]
 tema: hacking/introduccion
 orden: 7

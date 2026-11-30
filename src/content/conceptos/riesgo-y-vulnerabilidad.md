@@ -2,7 +2,7 @@
 titulo: Riesgo y vulnerabilidad
 descripcion: "Qué son activo, amenaza, vulnerabilidad, impacto y riesgo, cómo se relacionan y cómo se identifican y clasifican las vulnerabilidades (CVE, CWE, 0-day)."
 tipo: concepto
-asignaturas: [hacking, normativa, produccion]
+asignaturas: [hacking, normativa, produccion, incidentes]
 etiquetas: [riesgo, vulnerabilidad, activo, impacto, CVE, CWE, zero-day, 0-day, NVD]
 tema: hacking/introduccion
 orden: 6

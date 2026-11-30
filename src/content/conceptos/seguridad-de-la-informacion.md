@@ -2,7 +2,7 @@
 titulo: Seguridad de la información y principios CIA
 descripcion: "Diferencia entre seguridad de la información y seguridad informática, y los principios que se protegen: confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad."
 tipo: concepto
-asignaturas: [hacking, normativa]
+asignaturas: [hacking, normativa, incidentes]
 etiquetas: [CIA, CID, confidencialidad, integridad, disponibilidad, autenticidad, trazabilidad, no repudio]
 tema: hacking/introduccion
 orden: 3

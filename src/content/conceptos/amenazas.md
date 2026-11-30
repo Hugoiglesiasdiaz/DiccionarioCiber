@@ -37,7 +37,7 @@ probar en una auditoría.
 ## Ingeniería social
 
 Técnicas que engañan a las personas para que revelen información o hagan algo que
-beneficia al atacante: *phishing* (correo), *vishing* (llamada), *smishing* (SMS),
+beneficia al atacante: [*phishing*](../phishing/) (correo), *vishing* (llamada), *smishing* (SMS),
 suplantación o acceso físico siguiendo a un empleado (*tailgating*). Muchas auditorías las
 incluyen, siempre con autorización expresa ([Acuerdo de auditoría](../acuerdo-de-auditoria/)).
 

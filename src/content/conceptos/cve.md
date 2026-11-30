@@ -2,7 +2,7 @@
 titulo: CVE (Common Vulnerabilities and Exposures)
 descripcion: "La lista pública de vulnerabilidades conocidas: formato del CVE-ID, quién los asigna, qué información tiene cada uno, dónde buscarlos y ejemplos famosos."
 tipo: concepto
-asignaturas: [produccion, hacking]
+asignaturas: [produccion, hacking, incidentes]
 etiquetas: [CVE, CVE-ID, MITRE, CNA, CISA, vulnerabilidad, exploit, BlueKeep, regreSSHion, CVE-2024-6387, CVE-2019-0708, Exploit-DB]
 tema: produccion/nivel-seguridad
 orden: 4

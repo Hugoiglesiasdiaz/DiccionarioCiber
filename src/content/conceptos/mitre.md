@@ -2,7 +2,7 @@
 titulo: MITRE
 descripcion: "La organización detrás de CVE y CWE: qué es MITRE y qué mantiene (CVE, CWE, CAPEC, ATT&CK) y cómo se relaciona con el NIST."
 tipo: concepto
-asignaturas: [produccion, hacking]
+asignaturas: [produccion, hacking, incidentes]
 etiquetas: [MITRE, CVE, CWE, CAPEC, ATT&CK, tácticas, técnicas, NIST]
 tema: produccion/nivel-seguridad
 orden: 7

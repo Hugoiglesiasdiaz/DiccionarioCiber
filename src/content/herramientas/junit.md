@@ -15,6 +15,13 @@ La versión 5 (paquete `org.junit.jupiter`) se basa en anotaciones: cada método
 con `@Test` es un test, y las comprobaciones se hacen con la clase `Assertions`. La teoría
 de los tests está en [Pruebas unitarias](../../conceptos/pruebas-unitarias/).
 
+## Para qué sirve
+
+- Automatizar las pruebas unitarias de clases y métodos Java.
+- Repetir todas las pruebas tras cada cambio (regresión), también en Maven, Gradle o CI.
+- Probar muchos valores con un solo test (parametrizados) y comprobar excepciones y
+  tiempos.
+
 ## Instalación con Maven
 
 Los tests van en `src/test/java` (y sus ficheros en `src/test/resources`). En el `pom.xml`:
@@ -232,3 +239,11 @@ funciones (por ejemplo, Mockito) con `@ExtendWith`.
 
 Batería completa sobre una clase `Calculadora`, con límites y excepciones: [Pruebas
 unitarias de una calculadora](../../casos/pruebas-unitarias-calculadora/).
+
+## Advertencias
+
+- Que todos los tests pasen no significa que el código no tenga fallos: solo que no los
+  tiene en los casos probados. Incluye valores límite y entradas no válidas.
+- No calcules el resultado esperado con la misma operación que pruebas: el test pasaría
+  aunque la operación estuviera mal.
+- Los tests no deben depender del orden ni de datos que deje otro test.
