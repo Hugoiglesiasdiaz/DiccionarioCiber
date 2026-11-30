@@ -2,7 +2,7 @@
 titulo: Riesgo y vulnerabilidad
 descripcion: "Qué son activo, amenaza, vulnerabilidad, impacto y riesgo, cómo se relacionan y cómo se identifican y clasifican las vulnerabilidades (CVE, CWE, 0-day)."
 tipo: concepto
-asignaturas: [hacking, normativa]
+asignaturas: [hacking, normativa, produccion]
 etiquetas: [riesgo, vulnerabilidad, activo, impacto, CVE, CWE, zero-day, 0-day, NVD]
 tema: hacking/introduccion
 orden: 6
@@ -33,9 +33,9 @@ amenaza no tiene por dónde entrar. Sin activo valioso, el impacto es bajo.
 
 | Referencia | Qué es |
 | --- | --- |
-| **CVE** (*Common Vulnerabilities and Exposures*) | Identificador único de una vulnerabilidad concreta y pública: `CVE-AAAA-NNNNN` |
-| **CWE** (*Common Weakness Enumeration*) | Catálogo de **tipos** de debilidad: CWE-79 es XSS, CWE-89 es inyección SQL |
-| **NVD** | Base de datos del NIST que añade a cada CVE su puntuación [CVSS](../cvss/) |
+| [**CVE**](../cve/) (*Common Vulnerabilities and Exposures*) | Identificador único de una vulnerabilidad concreta y pública: `CVE-AAAA-NNNNN` |
+| [**CWE**](../cwe/) (*Common Weakness Enumeration*) | Catálogo de **tipos** de debilidad: CWE-79 es XSS, CWE-89 es inyección SQL |
+| [**NVD**](../nist-y-nvd/) | Base de datos del NIST que añade a cada CVE su puntuación [CVSS](../cvss/) |
 | **Zero-day (0-day)** | Vulnerabilidad que aún no conoce el fabricante o no tiene parche |
 
 ## Clasificación habitual
@@ -43,7 +43,7 @@ amenaza no tiene por dónde entrar. Sin activo valioso, el impacto es bajo.
 - **Por origen**: diseño, implementación (programación) o configuración (contraseñas por
   defecto, servicios innecesarios, permisos excesivos).
 - **Por tipo**: inyección, autenticación rota, exposición de datos, control de acceso,
-  desbordamiento de memoria… Para aplicaciones web la referencia es el **OWASP Top 10**.
+  desbordamiento de memoria… Para aplicaciones web la referencia es el [OWASP Top 10](../owasp-top-ten/).
 - **Por gravedad**: baja, media, alta o crítica, normalmente con [CVSS](../cvss/).
 
 ## Resumen

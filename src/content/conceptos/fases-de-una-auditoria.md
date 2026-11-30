@@ -2,7 +2,7 @@
 titulo: Fases de una auditoría de hacking ético
 descripcion: "Del pre-engagement al cierre: cómo se organiza una auditoría y qué fases técnicas sigue el pentest (reconocimiento, vulnerabilidades, explotación, post-explotación e informe)."
 tipo: concepto
-asignaturas: [hacking]
+asignaturas: [hacking, produccion]
 etiquetas: [auditoría, fases, pre-engagement, reporting, informe, PTES, explotación, post-explotación, persistencia]
 tema: hacking/introduccion
 orden: 9

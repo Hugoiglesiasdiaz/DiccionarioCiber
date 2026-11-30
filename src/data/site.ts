@@ -106,6 +106,18 @@ export const TEMAS: Partial<Record<AsignaturaId, Tema[]>> = {
       descripcion: 'Reconocimiento pasivo: buscadores, dorks, DNS y dominios, metadatos y herramientas OSINT.',
     },
   ],
+  produccion: [
+    {
+      id: 'pruebas',
+      nombre: 'Pruebas de software',
+      descripcion: 'Tipos de pruebas, técnicas para diseñarlas y pruebas unitarias en Java y Python.',
+    },
+    {
+      id: 'nivel-seguridad',
+      nombre: 'Nivel de seguridad requerido por aplicaciones',
+      descripcion: 'Cómo se decide cuánta seguridad necesita una aplicación y las fuentes abiertas que lo apoyan: CWE, CVE, NIST, OWASP.',
+    },
+  ],
   forense: [
     {
       id: 'introduccion',

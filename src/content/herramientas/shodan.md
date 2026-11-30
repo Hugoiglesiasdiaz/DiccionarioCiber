@@ -2,7 +2,7 @@
 titulo: Shodan
 descripcion: "Buscador de servicios y dispositivos conectados a Internet: filtros de búsqueda, consulta de una IP y uso desde la terminal con la API."
 tipo: herramienta
-asignaturas: [hacking]
+asignaturas: [hacking, produccion]
 extras: [comandos]
 etiquetas: [Shodan, IoT, banners, puertos, OSINT, reconocimiento pasivo, API, Censys, ZoomEye]
 actualizado: 2026-11-27
